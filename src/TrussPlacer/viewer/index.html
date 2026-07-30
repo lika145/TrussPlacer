@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TrussPlacer — 3D preview</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.1/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="hud">
+    <div class="brand">TrussPlacer · 3D</div>
+    <div id="status">Загрузка…</div>
+    <div class="legend">
+      <span><i class="swatch bottom"></i>Нижний пояс</span>
+      <span><i class="swatch top"></i>Верхний пояс</span>
+      <span><i class="swatch vertical"></i>Стойки</span>
+      <span><i class="swatch diagonal"></i>Раскосы</span>
+      <span><i class="swatch column"></i>Колонны</span>
+    </div>
+    <div class="hint">ЛКМ — вращение · клик по стержню — свойства · R — кадр</div>
+  </div>
+
+  <aside id="props" class="hidden">
+    <div class="props-title">Свойства элемента</div>
+    <div class="props-row"><span>ID</span><strong id="prop-id">—</strong></div>
+    <div class="props-row"><span>Тип</span><strong id="prop-kind">—</strong></div>
+    <div class="props-row"><span>Рама</span><strong id="prop-frame">—</strong></div>
+    <div class="props-row"><span>Длина</span><strong id="prop-len">—</strong></div>
+    <label class="props-label" for="prop-family">Семейство</label>
+    <select id="prop-family"></select>
+    <div class="props-actions">
+      <button type="button" id="btn-apply">Применить в плагин</button>
+      <button type="button" id="btn-clear" class="ghost">Сбросить</button>
+    </div>
+    <div id="prop-msg" class="props-msg"></div>
+  </aside>
+
+  <canvas id="c"></canvas>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

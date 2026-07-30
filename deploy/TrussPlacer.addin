@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>TrussPlacer</Name>
+    <Assembly>TrussPlacer.dll</Assembly>
+    <FullClassName>TrussPlacer.App</FullClassName>
+    <ClientId>8f2c1b7a-4e9d-4a61-9c3e-2d7f0a1b5c8e</ClientId>
+    <VendorId>ADZhilina</VendorId>
+    <VendorDescription>TrussPlacer — automated truss placement for Autodesk Revit</VendorDescription>
+  </AddIn>
+</RevitAddIns>

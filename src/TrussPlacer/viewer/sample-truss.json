@@ -1,0 +1,62 @@
+{
+  "format": "trussplacer-scene/v2",
+  "units": "mm",
+  "title": "Sample frame grid",
+  "generatedAt": "2026-07-29T00:00:00.0000000Z",
+  "placementMode": "FrameGrid",
+  "spanMm": 12000,
+  "heightMm": 3000,
+  "columnHeightMm": 6000,
+  "frameCount": 3,
+  "frameStepMm": 6000,
+  "meta": { "form": "Параллельная", "web": "Раскосы и стойки", "mode": "Каркас рам" },
+  "defaults": {
+    "BottomChord": "",
+    "TopChord": "",
+    "Vertical": "",
+    "Diagonal": "",
+    "Column": ""
+  },
+  "families": {
+    "framing": [
+      { "id": "demo-beam-a", "name": "Demo : Beam A" },
+      { "id": "demo-beam-b", "name": "Demo : Beam B" }
+    ],
+    "columns": [
+      { "id": "demo-col-a", "name": "Demo : Column A" },
+      { "id": "demo-col-b", "name": "Demo : Column B" }
+    ]
+  },
+  "overrides": {},
+  "elements": [
+    {"id":"f0-c0","frameIndex":0,"kind":"Column","role":"column","familyId":"demo-col-a","lengthMm":6000,"start":{"x":0,"y":0,"z":0},"end":{"x":0,"y":6000,"z":0}},
+    {"id":"f0-c1","frameIndex":0,"kind":"Column","role":"column","familyId":"demo-col-a","lengthMm":6000,"start":{"x":12000,"y":0,"z":0},"end":{"x":12000,"y":6000,"z":0}},
+    {"id":"f0-m0","frameIndex":0,"kind":"BottomChord","role":"truss","familyId":"demo-beam-a","lengthMm":6000,"start":{"x":0,"y":6000,"z":0},"end":{"x":6000,"y":6000,"z":0}},
+    {"id":"f0-m1","frameIndex":0,"kind":"BottomChord","role":"truss","familyId":"demo-beam-a","lengthMm":6000,"start":{"x":6000,"y":6000,"z":0},"end":{"x":12000,"y":6000,"z":0}},
+    {"id":"f0-m2","frameIndex":0,"kind":"TopChord","role":"truss","familyId":"demo-beam-a","lengthMm":6000,"start":{"x":0,"y":9000,"z":0},"end":{"x":6000,"y":9000,"z":0}},
+    {"id":"f0-m3","frameIndex":0,"kind":"TopChord","role":"truss","familyId":"demo-beam-a","lengthMm":6000,"start":{"x":6000,"y":9000,"z":0},"end":{"x":12000,"y":9000,"z":0}},
+    {"id":"f0-m4","frameIndex":0,"kind":"Vertical","role":"truss","familyId":"demo-beam-a","lengthMm":3000,"start":{"x":6000,"y":6000,"z":0},"end":{"x":6000,"y":9000,"z":0}},
+    {"id":"f0-m5","frameIndex":0,"kind":"Diagonal","role":"truss","familyId":"demo-beam-b","lengthMm":6708.204,"start":{"x":0,"y":9000,"z":0},"end":{"x":6000,"y":6000,"z":0}},
+    {"id":"f0-m6","frameIndex":0,"kind":"Diagonal","role":"truss","familyId":"demo-beam-b","lengthMm":6708.204,"start":{"x":6000,"y":6000,"z":0},"end":{"x":12000,"y":9000,"z":0}},
+
+    {"id":"f1-c0","frameIndex":1,"kind":"Column","role":"column","familyId":"demo-col-a","lengthMm":6000,"start":{"x":0,"y":0,"z":6000},"end":{"x":0,"y":6000,"z":6000}},
+    {"id":"f1-c1","frameIndex":1,"kind":"Column","role":"column","familyId":"demo-col-a","lengthMm":6000,"start":{"x":12000,"y":0,"z":6000},"end":{"x":12000,"y":6000,"z":6000}},
+    {"id":"f1-m0","frameIndex":1,"kind":"BottomChord","role":"truss","familyId":"demo-beam-a","lengthMm":6000,"start":{"x":0,"y":6000,"z":6000},"end":{"x":6000,"y":6000,"z":6000}},
+    {"id":"f1-m1","frameIndex":1,"kind":"BottomChord","role":"truss","familyId":"demo-beam-a","lengthMm":6000,"start":{"x":6000,"y":6000,"z":6000},"end":{"x":12000,"y":6000,"z":6000}},
+    {"id":"f1-m2","frameIndex":1,"kind":"TopChord","role":"truss","familyId":"demo-beam-a","lengthMm":6000,"start":{"x":0,"y":9000,"z":6000},"end":{"x":6000,"y":9000,"z":6000}},
+    {"id":"f1-m3","frameIndex":1,"kind":"TopChord","role":"truss","familyId":"demo-beam-a","lengthMm":6000,"start":{"x":6000,"y":9000,"z":6000},"end":{"x":12000,"y":9000,"z":6000}},
+    {"id":"f1-m4","frameIndex":1,"kind":"Vertical","role":"truss","familyId":"demo-beam-a","lengthMm":3000,"start":{"x":6000,"y":6000,"z":6000},"end":{"x":6000,"y":9000,"z":6000}},
+    {"id":"f1-m5","frameIndex":1,"kind":"Diagonal","role":"truss","familyId":"demo-beam-b","lengthMm":6708.204,"start":{"x":0,"y":9000,"z":6000},"end":{"x":6000,"y":6000,"z":6000}},
+    {"id":"f1-m6","frameIndex":1,"kind":"Diagonal","role":"truss","familyId":"demo-beam-b","lengthMm":6708.204,"start":{"x":6000,"y":6000,"z":6000},"end":{"x":12000,"y":9000,"z":6000}},
+
+    {"id":"f2-c0","frameIndex":2,"kind":"Column","role":"column","familyId":"demo-col-b","lengthMm":6000,"start":{"x":0,"y":0,"z":12000},"end":{"x":0,"y":6000,"z":12000}},
+    {"id":"f2-c1","frameIndex":2,"kind":"Column","role":"column","familyId":"demo-col-b","lengthMm":6000,"start":{"x":12000,"y":0,"z":12000},"end":{"x":12000,"y":6000,"z":12000}},
+    {"id":"f2-m0","frameIndex":2,"kind":"BottomChord","role":"truss","familyId":"demo-beam-a","lengthMm":6000,"start":{"x":0,"y":6000,"z":12000},"end":{"x":6000,"y":6000,"z":12000}},
+    {"id":"f2-m1","frameIndex":2,"kind":"BottomChord","role":"truss","familyId":"demo-beam-a","lengthMm":6000,"start":{"x":6000,"y":6000,"z":12000},"end":{"x":12000,"y":6000,"z":12000}},
+    {"id":"f2-m2","frameIndex":2,"kind":"TopChord","role":"truss","familyId":"demo-beam-a","lengthMm":6000,"start":{"x":0,"y":9000,"z":12000},"end":{"x":6000,"y":9000,"z":12000}},
+    {"id":"f2-m3","frameIndex":2,"kind":"TopChord","role":"truss","familyId":"demo-beam-a","lengthMm":6000,"start":{"x":6000,"y":9000,"z":12000},"end":{"x":12000,"y":9000,"z":12000}},
+    {"id":"f2-m4","frameIndex":2,"kind":"Vertical","role":"truss","familyId":"demo-beam-a","lengthMm":3000,"start":{"x":6000,"y":6000,"z":12000},"end":{"x":6000,"y":9000,"z":12000}},
+    {"id":"f2-m5","frameIndex":2,"kind":"Diagonal","role":"truss","familyId":"demo-beam-b","lengthMm":6708.204,"start":{"x":0,"y":9000,"z":12000},"end":{"x":6000,"y":6000,"z":12000}},
+    {"id":"f2-m6","frameIndex":2,"kind":"Diagonal","role":"truss","familyId":"demo-beam-b","lengthMm":6708.204,"start":{"x":6000,"y":6000,"z":12000},"end":{"x":12000,"y":9000,"z":12000}}
+  ]
+}
